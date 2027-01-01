@@ -4,13 +4,15 @@
 
 I've always wanted a way to monitor the sump pump in my house.  I toyed with building my own but my EE skills are just not good enough to do that within the bounds of my free time.  So instead, after finding a few repositories where people have reverse engineered the PumpSpy Outlet to work with Home Assistant, I purchased a PumpSpy outlet off eBay that was listed as non-working.  I figured I could probably figure out what was wrong with it.
 
-When I first got the outlet, I plugged it in and it was solid red.  I followed the instructions I found online to reset the device.  Within a few seconds I had the device in setup mode (amber lights) and I verified the device was broadcasting its PumpSpy WiFi network.  I unplugged things and put in on the desk thinking I had got this fixed.  Fast forward a week and I went to actually setup the device and was greeted with a red light again.  I tried everything I did previously to get the device back into setup mode and nothing worked.  I tried several different times over several different days, no luck.
+When I first got the outlet, I plugged it in and was greeted with a flashing red light.  I followed the official instructions I found online to reset the device.  Within a few seconds I had the device in setup mode (amber lights) and I verified the device was broadcasting its PumpSpy WiFi network.  I unplugged the outlet and put in on the desk thinking I got this fixed and would set it up later.
 
-I composed an email to the PumpSpy support about what had happened and what I was hoping they could help with.  I did receive a response after a few weeks, but because I bought the device from eBay, they wouldn't exchange it.  I explained how I didn't want to exchange it but wanted to fix it... they replied with sorry we can't help you.
+Fast forward a week or so and I went to actually setup the device and was greeted with a red light again, this time a solid red light, not blinking.  I tried everything I did previously to get the device back into setup mode and nothing worked.  I continued to try on several different occasions over the next week, no luck.
 
-At that point I considered that authorization to crack this sucker open and see what it was made of.
+I composed an email and sent it to the official PumpSpy support email address.  I kinda had some hopes because this seems like a small business located in Michigan.  I explained what had happened and what I was hoping they could help with.  I did receive a response after a few weeks, but because I bought the device from eBay, they wouldn't exchange it.  I replied and explained how I didn't want to exchange it but wanted to fix it... they replied with sorry we can't help you.
 
-What follows is all the information that me and Gemini figured out.  Yes I know "AI", but without it this would have taken me a month or more of digging, and I managed to do this about 10 hours after work.
+At that point I considered that authorization to do whatever I could to salvage this device instead of throwing it in the trash.
+
+What follows is all the information that me and Gemini figured out.  Yes I know "AI", but without it this would have taken me a month or more of digging, and I managed to do this about 10 hours of work after day job.
 
 I did let Gemini summarize what we found, I'll try to proof it and add some pictures eventually.
 
