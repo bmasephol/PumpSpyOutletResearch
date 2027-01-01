@@ -1,4 +1,6 @@
-# This is a collection of information that I put together while troubleshooting my PumpSpy Outlet.
+# PumpSpy Outlet
+
+## Backstory
 
 I've always wanted a way to monitor the sump pump in my house.  I toyed with building my own but my EE skills are just not good enough to do that within the bounds of my free time.  So instead, after finding a few repositories where people have reverse engineered the PumpSpy Outlet to work with Home Assistant, I purchased a PumpSpy outlet off eBay that was listed as non-working.  I figured I could probably figure out what was wrong with it.
 
